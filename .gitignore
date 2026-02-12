@@ -1,0 +1,55 @@
+# ============================================================
+# .gitignore — Health Surveillance Platform
+# ============================================================
+
+# NEVER commit secrets — bots scan GitHub within minutes
+.env
+credentials/
+*.json
+!package.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files — too large for GitHub
+data/raw/
+data/processed/
+*.csv
+*.parquet
+!data/samples/*.csv
+
+# ML artifacts
+mlruns/
+mlartifacts/
+models/*.pkl
+models/*.joblib
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# DBT
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Test cache
+.pytest_cache/
+.coverage
